@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FJWU Tech Fest</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 48px; }
+    .card { max-width: 720px; margin: 0 auto; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 32px; }
+    .badge { display: inline-block; background: #0ea5e9; color: #0f172a; font-weight: bold; padding: 6px 12px; border-radius: 999px; font-size: 13px; }
+    h1 { margin: 16px 0 8px; font-size: 32px; }
+    p { color: #cbd5e1; line-height: 1.6; }
+    .meta { margin-top: 24px; padding-top: 16px; border-top: 1px solid #334155; font-size: 14px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Automated AWS Deployment</span>
+    <h1>FJWU Tech Fest Website</h1>
+    <p>Provisioned with Terraform (VPC, ALB, EC2, S3 Remote State) and configured with Ansible &amp; Nginx.</p>
+    <div class="meta">
+      <div><strong>Served by:</strong> {{ server_label }}</div>
+      <div><strong>Host:</strong> {{ inventory_hostname }} ({{ ansible_host }})</div>
+    </div>
+  </div>
+</body>
+</html>
